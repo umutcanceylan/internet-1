@@ -1,0 +1,136 @@
+/* temel stil ayarları */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* açık mod (varsayılan) */
+body.light-mode {
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* karanlık mod */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+/* menü stili */
+.menu {
+  text-align: right;
+  display: flex;
+  justify-content: flex-end;
+  background: #eee;
+  padding: 10px;
+}
+
+.dark-mode .menu {
+  background: #333;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu li {
+  display: inline;
+  margin-left: 15px;
+  font-family: Arial;
+}
+
+.menu a {
+  text-decoration: none;
+  color: blue;
+}
+
+.dark-mode .menu a {
+  color: blue;
+}
+
+/* container stili - sayfayı ikiye bölüyor */
+.container {
+  font-family: Arial;
+  font-size: 15px;
+  display: flex;
+  padding: 20px;
+}
+
+textarea,
+input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tablo {
+  flex: 1;
+}
+
+.duyuru {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.cookie {
+  width: 100%;
+  display: inline-block;
+  padding: 20px;
+}
+
+/* karanlık mod için tablo ve input stilleri */
+.dark-mode table,
+.dark-mode td {
+  border-color: #444;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* Menü tıklama efekti */
+.menu a:active {
+  border: 2px solid red;
+  animation: fadeOut 0.5s forwards;
+}
+
+@keyframes fadeOut {
+  0% {
+    border: 2px solid red;
+    opacity: 1;
+  }
+
+  100% {
+    border: 2px solid transparent;
+    opacity: 1;
+  }
+}
+
+/* Hedef bölüm vurgulaması */
+:target {
+  animation: highlight 1s ease-out;
+}
+
+@keyframes highlight {
+  0% {
+    outline: 3px solid red;
+  }
+
+  100% {
+    outline: 3px solid transparent;
+  }
+}
+
+/* Aktif menü linki */
+.menu a.active {
+  border: 2px solid red;
+  padding: 2px 5px;
+}
